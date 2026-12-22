@@ -3,6 +3,10 @@ To contribute to the roadmap, I recommend reviewing the issues on this repositor
 
 * [Browse our RFDs](https://github.com/orgs/OpenCHAMI/projects/1/views/3)
 
+## Architecture proposals
+
+- [Inventory service architecture](architecture/inventory-service.md) and [design review milestone](https://github.com/OpenCHAMI/roadmap/milestone/2)
+
 ## Microservice Releases
 
 | Repository | Release | Container | Attestations |
